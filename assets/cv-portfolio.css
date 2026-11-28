@@ -388,3 +388,38 @@
         .cell-output:has(#project-portfolio) + .cell-output .cv-project-portfolio .gt_row {
           border-bottom-color: #e5e7eb;
         }
+
+        .cv-print-fab {
+          position: fixed;
+          right: 1.25rem;
+          bottom: 1.25rem;
+          z-index: 1050;
+          display: inline-flex;
+          align-items: center;
+          gap: 0.45rem;
+          padding: 0.7rem 1.05rem;
+          border: none;
+          border-radius: 999px;
+          background: #007bbb;
+          color: #fff;
+          font-size: 0.95rem;
+          font-weight: 700;
+          line-height: 1.2;
+          letter-spacing: 0.01em;
+          box-shadow: 0 4px 14px rgba(0, 123, 187, 0.35);
+          cursor: pointer;
+        }
+        .cv-print-fab:hover,
+        .cv-print-fab:focus-visible {
+          background: #0069a0;
+          color: #fff;
+          outline: none;
+        }
+        .cv-print-fab:focus-visible {
+          box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.9), 0 0 0 5px #007bbb;
+        }
+        @media print {
+          .cv-print-fab {
+            display: none !important;
+          }
+        }
